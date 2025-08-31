@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iConnect Guyana</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #004aad;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-weight: 700;
+      letter-spacing: 2px;
+      cursor: default;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 2rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      height: 400px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+    }
+
+    section {
+      margin-top: 3rem;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    section h3 {
+      margin-bottom: 1rem;
+      color: #004aad;
+      font-size: 1.8rem;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    ul.services-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    ul.services-list li {
+      background: #e4e9f7;
+      margin-bottom: 1rem;
+      padding: 1rem 1.5rem;
+      border-radius: 5px;
+      font-weight: 600;
+      color: #004aad;
+      box-shadow: 1px 1px 5px rgba(0,0,0,0.05);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin-top: 1rem;
+    }
+
+    label {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      resize: vertical;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #004aad;
+      outline: none;
+    }
+
+    button {
+      background: #004aad;
+      color: white;
+      border: none;
+      padding: 0.85rem;
+      font-size: 1.1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background: #00337a;
+    }
+
+    footer {
+      background: #004aad;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 0.5rem;
+      }
+      nav a {
+        margin-left: 0;
+        margin-right: 1.5rem;
+      }
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>iConnect Guyana</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Connecting Guyana's Future</h2>
+  <p>Reliable, fast, and innovative connectivity solutions tailored for every need.</p>
+</div>
+
+<div class="container">
+
+  <section id="about">
+    <h3>About iConnect Guyana</h3>
+    <p>
+      At iConnect Guyana, we believe that connection is the key to growth. We provide innovative telecommunication and internet solutions designed to empower individuals, businesses, and communities across Guyana. Our mission is to bridge the digital divide by delivering fast, reliable, and affordable connectivity services.
+    </p>
+  </section>
+
+  <section id="services">
+    <h3>Our Services</h3>
+    <ul class="services-list">
+      <li>High-Speed Internet Access</li>
+      <li>Business Network Solutions</li>
+      <li>Wireless and Fiber Optic Installations</li>
+      <li>Technical Support and Consultation</li>
+      <li>Custom Connectivity Plans</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <p>Have questions? Want to get started? Reach out to our team today!</p>
+    <form action="mailto:info@iconnectgy.com" method="POST" enctype="text/plain">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2025 iConnect Guyana | Empowering Connections
+</footer>
+
+</body>
+</html>
